@@ -12,7 +12,7 @@ Atuo como desenvolvedor em uma software house e construo aplicações web de pon
 | --- | --- | --- |
 | **[Nexus](https://github.com/enzoguinossi/nexus)** | Sistema full stack de controle de estoque e logística para 105+ escolas e creches municipais. | Next.js 16 · TypeScript · Prisma · MySQL · JWT · Vitest |
 | **[Gupy Sync](https://github.com/enzoguinossi/gupy-sync)** | CLI open source para sincronizar certificados e formações do LinkedIn com a Gupy. | Node.js · TypeScript · Axios |
-| **[Me Leva](https://github.com/enzoguinossi/me-leva)** | MVP front-end de uma aplicação para encontrar pessoas e atividades esportivas perto de você. [Demo](https://melevafeso.guinossi.com) | React 19 · Vite · Figma |
+| **[Me Leva](https://github.com/anayralima/MeLeva)** | MVP completo de uma aplicação para encontrar pessoas e atividades esportivas perto de você. [Demo](https://meleva.aguiartechnology.com.br/) | React 19 · Vite · Tailwind CSS · Vitest |
 | **[PortuShot](https://github.com/enzoguinossi/portu-shot)** | Editor que transforma código Portugol em snippets visuais exportáveis em PNG. [Demo](https://portushot.vercel.app) | React · Prism.js · html-to-image |
 | **[APIFilmes](https://github.com/enzoguinossi/api-filmes)** | API REST para catálogo de filmes, com CRUD, filtros, validação e documentação OpenAPI. | Java 25 · Spring Boot · JPA · MySQL |
 | **[ADS UNIFESO 2026](https://github.com/enzoguinossi/ads-unifeso-2026)** | Site colaborativo da turma de Análise e Desenvolvimento de Sistemas. | Next.js · TypeScript · Tailwind · Supabase |
