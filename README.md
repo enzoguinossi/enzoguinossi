@@ -1,87 +1,52 @@
-# 👋 Olá, eu sou o Enzo
+# Enzo Guinossi
 
-Sou desenvolvedor em formação, com foco em **desenvolvimento backend e web**, interessado em construir soluções bem estruturadas, escaláveis e alinhadas às boas práticas de engenharia de software. Busco constantemente aprimorar minhas habilidades técnicas por meio de projetos práticos e estudo contínuo.
+**Desenvolvedor Full Stack em formação** · Teresópolis, RJ
 
----
+Construo aplicações web de ponta a ponta com TypeScript, React/Next.js, Node.js e bancos relacionais. Também desenvolvo APIs em Java/Spring Boot e tenho base em suporte técnico.
 
-## 🎯 Objetivo Profissional
+[Portfólio](https://enzo.guinossi.com) · [LinkedIn](https://www.linkedin.com/in/enzoguinossi/) · [Email](mailto:enzo@guinossi.com)
 
-- Construir uma base sólida como desenvolvedor de software  
-- Desenvolver projetos reais para fortalecer meu portfólio  
-- Colaborar com projetos **open source** e ambientes colaborativos  
-- Evoluir continuamente em arquitetura, boas práticas e ferramentas do ecossistema JavaScript  
+## Projetos em destaque
 
----
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| **[Nexus](https://github.com/enzoguinossi/ProjetoFinalFAETEC)** | Sistema full stack de controle de estoque e logística para um galpão que atende 105+ escolas e creches municipais. | Next.js 16 · TypeScript · Prisma · MySQL · JWT · Vitest |
+| **[Gupy Sync](https://github.com/enzoguinossi/gupy-sync)** | CLI open source para sincronizar certificados e formações do LinkedIn com a Gupy. | Node.js · TypeScript · Axios |
+| **[Me Leva](https://github.com/enzoguinossi/MeLevaFeso)** | MVP front-end de uma aplicação para encontrar pessoas e atividades esportivas perto de você. [Demo](https://melevafeso.guinossi.com) | React 19 · Vite · Figma |
+| **[PortuShot](https://github.com/enzoguinossi/PortuShot)** | Editor que transforma código Portugol em snippets visuais exportáveis em PNG. [Demo](https://portushot.vercel.app) | React · Prism.js · html-to-image |
+| **[APIFilmes](https://github.com/enzoguinossi/APIFilmes)** | API REST para catálogo de filmes, com CRUD, filtros, validação e documentação OpenAPI. | Java 25 · Spring Boot · JPA · MySQL |
+| **[ADS UNIFESO 2026](https://github.com/enzoguinossi/unifeso)** | Site colaborativo da turma de Análise e Desenvolvimento de Sistemas. | Next.js · TypeScript · Tailwind · Supabase |
 
-## 🛠️ Stack Principal
+## Stack
 
-<p align="center">
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/>
-  </a>
-  <a href="https://www.typescriptlang.org/docs/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"/>
-  </a>
-  <a href="https://nodejs.org/en/docs" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48" height="48" alt="Express"/>
-  </a>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
----
+**Front-end:** React, Next.js, Vite, Tailwind CSS  
+**Back-end:** Node.js, Express, Spring Boot, Prisma, JPA  
+**Banco de dados:** MySQL/MariaDB, Supabase  
+**Ferramentas:** Git, GitHub, Vitest, Bruno, Postman
 
-## 🚧 Projetos em Desenvolvimento
+## Formação
 
-- [**Gupy LinkedIn Sync**](https://github.com/enzoguinossi/gupy-linkedin-sync)  
-  Ferramenta desenvolvida em Node.js para sincronização e automação de dados, com foco em processamento de informações e integração de serviços.
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNIFESO (2026–2028)
+- **Técnico em Informática** — FAETEC (2025–2026)
+- Cursos de JavaScript, Node.js, React, Java e banco de dados pela Alura
 
-> 📌 *Os projetos estão em constante evolução e recebem melhorias conforme avanço nos estudos.*
+## Contato
 
----
-
-## 📚 Áreas de Interesse / Quero Desenvolver Mais
-
-<p align="center">
-  <a href="https://docwiki.embarcadero.com/RADStudio/Athens/en/Delphi_Language_Reference" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/delphi/delphi-original.svg" width="40" height="40" alt="Delphi"/>
-  </a>
-  <a href="https://react.dev/learn" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  </a>
-  <a href="https://docs.oracle.com/en/java/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-  </a>
-  <a href="https://docs.flutter.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/>
-  </a>
-  <a href="https://dart.dev/guides" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart"/>
-  </a>
-  <a href="https://docs.python.org/3/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  </a>
-</p>
-
-> Tecnologias que considero relevantes para ampliar meu repertório técnico e explorar diferentes paradigmas e áreas do desenvolvimento de software.
+- Portfólio: [enzo.guinossi.com](https://enzo.guinossi.com)
+- LinkedIn: [linkedin.com/in/enzoguinossi](https://www.linkedin.com/in/enzoguinossi/)
+- Email: [enzo@guinossi.com](mailto:enzo@guinossi.com)
 
 ---
 
-## 🌐 Contato & Redes
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/enzoguinossi/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
-  </a>
-  <a href="https://discordapp.com/users/276830914695266324" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/50/5865F2/discord-logo.png" width="40" height="40" alt="Discord"/>
-  </a>
-  <a href="https://stackoverflow.com/users/28679254/enzoguinossi" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/50/6e7dff/stackoverflow.png" width="40" height="40" alt="Stack Overflow"/>
-  </a>
-</p>
-
----
-
-📫 Fique à vontade para entrar em contato para trocar ideias, colaborar em projetos ou discutir tecnologia.
+Aberto a oportunidades de estágio e desenvolvimento júnior.
