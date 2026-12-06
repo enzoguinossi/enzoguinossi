@@ -1,8 +1,8 @@
 # Enzo Guinossi
 
-**Desenvolvedor Full Stack em formação** · Teresópolis, RJ
+**Desenvolvedor Full Stack** · Teresópolis, RJ
 
-Construo aplicações web de ponta a ponta com TypeScript, React/Next.js, Node.js e bancos relacionais. Também desenvolvo APIs em Java/Spring Boot e tenho base em suporte técnico.
+Atuo como desenvolvedor em uma software house e construo aplicações web de ponta a ponta com TypeScript, React/Next.js, Node.js e bancos relacionais. Também desenvolvo APIs em Java/Spring Boot.
 
 [Portfólio](https://enzo.guinossi.com) · [LinkedIn](https://www.linkedin.com/in/enzoguinossi/) · [Email](mailto:enzo@guinossi.com)
 
@@ -10,12 +10,12 @@ Construo aplicações web de ponta a ponta com TypeScript, React/Next.js, Node.j
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
-| **[Nexus](https://github.com/enzoguinossi/ProjetoFinalFAETEC)** | Sistema full stack de controle de estoque e logística para um galpão que atende 105+ escolas e creches municipais. | Next.js 16 · TypeScript · Prisma · MySQL · JWT · Vitest |
+| **[Nexus](https://github.com/enzoguinossi/nexus)** | Sistema full stack de controle de estoque e logística para 105+ escolas e creches municipais. | Next.js 16 · TypeScript · Prisma · MySQL · JWT · Vitest |
 | **[Gupy Sync](https://github.com/enzoguinossi/gupy-sync)** | CLI open source para sincronizar certificados e formações do LinkedIn com a Gupy. | Node.js · TypeScript · Axios |
-| **[Me Leva](https://github.com/enzoguinossi/MeLevaFeso)** | MVP front-end de uma aplicação para encontrar pessoas e atividades esportivas perto de você. [Demo](https://melevafeso.guinossi.com) | React 19 · Vite · Figma |
-| **[PortuShot](https://github.com/enzoguinossi/PortuShot)** | Editor que transforma código Portugol em snippets visuais exportáveis em PNG. [Demo](https://portushot.vercel.app) | React · Prism.js · html-to-image |
-| **[APIFilmes](https://github.com/enzoguinossi/APIFilmes)** | API REST para catálogo de filmes, com CRUD, filtros, validação e documentação OpenAPI. | Java 25 · Spring Boot · JPA · MySQL |
-| **[ADS UNIFESO 2026](https://github.com/enzoguinossi/unifeso)** | Site colaborativo da turma de Análise e Desenvolvimento de Sistemas. | Next.js · TypeScript · Tailwind · Supabase |
+| **[Me Leva](https://github.com/enzoguinossi/me-leva)** | MVP front-end de uma aplicação para encontrar pessoas e atividades esportivas perto de você. [Demo](https://melevafeso.guinossi.com) | React 19 · Vite · Figma |
+| **[PortuShot](https://github.com/enzoguinossi/portu-shot)** | Editor que transforma código Portugol em snippets visuais exportáveis em PNG. [Demo](https://portushot.vercel.app) | React · Prism.js · html-to-image |
+| **[APIFilmes](https://github.com/enzoguinossi/api-filmes)** | API REST para catálogo de filmes, com CRUD, filtros, validação e documentação OpenAPI. | Java 25 · Spring Boot · JPA · MySQL |
+| **[ADS UNIFESO 2026](https://github.com/enzoguinossi/ads-unifeso-2026)** | Site colaborativo da turma de Análise e Desenvolvimento de Sistemas. | Next.js · TypeScript · Tailwind · Supabase |
 
 ## Stack
 
@@ -46,7 +46,3 @@ Construo aplicações web de ponta a ponta com TypeScript, React/Next.js, Node.j
 - Portfólio: [enzo.guinossi.com](https://enzo.guinossi.com)
 - LinkedIn: [linkedin.com/in/enzoguinossi](https://www.linkedin.com/in/enzoguinossi/)
 - Email: [enzo@guinossi.com](mailto:enzo@guinossi.com)
-
----
-
-Aberto a oportunidades de estágio e desenvolvimento júnior.
